@@ -33,7 +33,6 @@ function validateName(name) {
 }
 
 function selectRandomFriend() {
-    console.log('TO DO: sort friends from array');
     
     if (friends.length > 0) {
         const randomIndex = Math.floor(Math.random() * friends.length);
